@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 270" width="1080" height="270" role="img" aria-labelledby="title desc">
+<title id="title">One milk sale from stock to receipt</title>
+<desc id="desc">The shop starts with 10 cartons, sells 4 at Rs. 200 each and has 6 left. The receipt totals Rs. 800.</desc>
+<defs><linearGradient id="bg" x2="100%" y2="100%"><stop stop-color="#0b1a30"/><stop offset="1" stop-color="#1c3652"/></linearGradient></defs>
+<rect width="1080" height="270" rx="22" fill="url(#bg)"/>
+<g font-family="Arial, Helvetica, sans-serif">
+  <text x="48" y="61" font-size="34" font-weight="bold" fill="white">Milk</text>
+  <text x="619" y="60" text-anchor="end" font-size="28" fill="#d7e7fa">10 units before sale</text>
+  <g transform="translate(50,104)" stroke-linejoin="round">
+    <path d="M2 14 12 3H37L47 14V70H2Z" fill="#53e0bd" stroke="#53e0bd" stroke-width="3"/>
+    <path d="M2 15H47M12 3V-3H37V3" stroke="#14384a" stroke-width="3" fill="none"/>
+    <path d="M24 29C19 37 14 43 14 48a10 10 0 0 0 20 0C34 43 29 37 24 29" fill="#10334a"/>
+  </g>
+  <g transform="translate(108,104)" stroke-linejoin="round">
+    <path d="M2 14 12 3H37L47 14V70H2Z" fill="#53e0bd" stroke="#53e0bd" stroke-width="3"/>
+    <path d="M2 15H47M12 3V-3H37V3" stroke="#14384a" stroke-width="3" fill="none"/>
+    <path d="M24 29C19 37 14 43 14 48a10 10 0 0 0 20 0C34 43 29 37 24 29" fill="#10334a"/>
+  </g>
+  <g transform="translate(166,104)" stroke-linejoin="round">
+    <path d="M2 14 12 3H37L47 14V70H2Z" fill="#53e0bd" stroke="#53e0bd" stroke-width="3"/>
+    <path d="M2 15H47M12 3V-3H37V3" stroke="#14384a" stroke-width="3" fill="none"/>
+    <path d="M24 29C19 37 14 43 14 48a10 10 0 0 0 20 0C34 43 29 37 24 29" fill="#10334a"/>
+  </g>
+  <g transform="translate(224,104)" stroke-linejoin="round">
+    <path d="M2 14 12 3H37L47 14V70H2Z" fill="#53e0bd" stroke="#53e0bd" stroke-width="3"/>
+    <path d="M2 15H47M12 3V-3H37V3" stroke="#14384a" stroke-width="3" fill="none"/>
+    <path d="M24 29C19 37 14 43 14 48a10 10 0 0 0 20 0C34 43 29 37 24 29" fill="#10334a"/>
+  </g>
+  <g transform="translate(282,104)" stroke-linejoin="round">
+    <path d="M2 14 12 3H37L47 14V70H2Z" fill="#53e0bd" stroke="#53e0bd" stroke-width="3"/>
+    <path d="M2 15H47M12 3V-3H37V3" stroke="#14384a" stroke-width="3" fill="none"/>
+    <path d="M24 29C19 37 14 43 14 48a10 10 0 0 0 20 0C34 43 29 37 24 29" fill="#10334a"/>
+  </g>
+  <g transform="translate(340,104)" stroke-linejoin="round">
+    <path d="M2 14 12 3H37L47 14V70H2Z" fill="#53e0bd" stroke="#53e0bd" stroke-width="3"/>
+    <path d="M2 15H47M12 3V-3H37V3" stroke="#14384a" stroke-width="3" fill="none"/>
+    <path d="M24 29C19 37 14 43 14 48a10 10 0 0 0 20 0C34 43 29 37 24 29" fill="#10334a"/>
+  </g>
+  <g transform="translate(398,104)" stroke-linejoin="round">
+    <path d="M2 14 12 3H37L47 14V70H2Z" fill="#203550" stroke="#ffc087" stroke-width="3"/>
+    <path d="M2 15H47M12 3V-3H37V3" stroke="#ffc087" stroke-width="3" fill="none"/>
+    <path d="m13 43 8 8 15-17" fill="none" stroke="#ffc087" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(456,104)" stroke-linejoin="round">
+    <path d="M2 14 12 3H37L47 14V70H2Z" fill="#203550" stroke="#ffc087" stroke-width="3"/>
+    <path d="M2 15H47M12 3V-3H37V3" stroke="#ffc087" stroke-width="3" fill="none"/>
+    <path d="m13 43 8 8 15-17" fill="none" stroke="#ffc087" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(514,104)" stroke-linejoin="round">
+    <path d="M2 14 12 3H37L47 14V70H2Z" fill="#203550" stroke="#ffc087" stroke-width="3"/>
+    <path d="M2 15H47M12 3V-3H37V3" stroke="#ffc087" stroke-width="3" fill="none"/>
+    <path d="m13 43 8 8 15-17" fill="none" stroke="#ffc087" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(572,104)" stroke-linejoin="round">
+    <path d="M2 14 12 3H37L47 14V70H2Z" fill="#203550" stroke="#ffc087" stroke-width="3"/>
+    <path d="M2 15H47M12 3V-3H37V3" stroke="#ffc087" stroke-width="3" fill="none"/>
+    <path d="m13 43 8 8 15-17" fill="none" stroke="#ffc087" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <path d="M52 193v7h335v-7" stroke="#53e0bd" stroke-width="2.5" fill="none"/>
+  <path d="M400 193v7h219v-7" stroke="#ffc087" stroke-width="2.5" fill="none"/>
+  <g font-size="28" font-weight="bold" text-anchor="middle">
+    <text x="219" y="238" fill="#77efcf">6 in stock</text>
+    <text x="509" y="238" fill="#ffcb9e">4 sold</text>
+  </g>
+  <path d="M687 25H1039V238l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8l-11 8 -11-8Z" fill="#f5f7f4"/>
+  <g fill="#0e2135">
+    <text x="716" y="72" font-weight="bold" font-size="24" letter-spacing="3">BILL #1</text>
+    <path d="m972 57 10 10 21-23" stroke="#00795b" stroke-width="6" fill="none" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="716" y="122" font-size="30">4 × Rs. 200</text>
+    <path d="M716 146h293" stroke="#96a9b4" stroke-width="2" stroke-dasharray="7 6"/>
+    <text x="716" y="201" font-size="28">Total</text>
+    <text x="1010" y="201" font-size="41" font-weight="bold" text-anchor="end">Rs. 800</text>
+  </g>
+</g>
+</svg>
